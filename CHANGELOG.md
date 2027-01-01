@@ -8,6 +8,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Refreshed `uv.lock` and `Cargo.lock`, which clears the known
+  vulnerabilities in the locked certifi, filelock, fsspec, pillow and pyjwt.
+  One remains: pillow 13.0.0 (CVE-2026-137940) has no fixed release yet. It
+  is locked only through the dev group.
+
+### Changed
+
+- Updated the pinned GitHub Actions.
+
 ## [0.1.5] — 2026-09-23
 
 ### Fixed
