@@ -101,7 +101,7 @@ dev = [
   "pytest-benchmark>=5.0",
   "pytest-cov>=7.1.0",
   "ruff>=0.15.12",
-  "ty>=0.0.34,<0.1",
+  "ty>=0.0.115,<0.1",
 ]
 
 [tool.maturin]
@@ -137,6 +137,7 @@ addopts = [
   "--strict-config",
 ]
 markers = [
+  "network: requires public-internet access (no API key)",
   "unit: focused unit checks",
   "integration: end-to-end checks (real PDFs, real corpora)",
   "live: requires live API credentials (LLM, embeddings, search)",
